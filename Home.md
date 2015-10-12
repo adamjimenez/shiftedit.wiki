@@ -14,30 +14,30 @@ Queue saves
 Autosave  
 Menu bar  
 Tabs  
-	New tab page  
-Context menu options  
-Toolbar  
-Drop from desktop  
-Drop from tree  
-Chrome style tab overflow  
-Update browser tab title  
-Tooltips  
-Hash changes  
-Restore tabs  
+* New tab page  
+* Context menu options  
+* Toolbar  
+* Drop from desktop  
+* Drop from tree  
+* Chrome style tab overflow  
+* Update browser tab title  
+* Tooltips  
+* Hash changes  
+* Restore tabs  
 Preferences  
 Site  
-	New**  
-	Edit**  
-	Duplicate  
-	Delete  
-	Import  
-	Export  
-	Download  
-	Master password  
-	Password prompt  
+* 	New**  
+* 	Edit**  
+* 	Duplicate  
+* 	Delete  
+* 	Import  
+* 	Export  
+* 	Download  
+* 	Master password  
+* 	Password prompt  
 Editor  
-	Restore folds  
-	Context menu  
+* 	Restore folds  
+* 	Context menu  
 Syntax errors  
 GDrive  
 Collaboration  
@@ -50,18 +50,18 @@ Functions
 Notes  
 Snippets  
 Tree  
-	New file  
-Rename  
-Delete  
-Delete dir  
-Copy  
-Upload file  
-Upload folder  
-Drop from desktop  
-Download zip  
-Extract  
-Chmod  
-Move  
+* New file  
+* Rename  
+* Delete  
+* Delete dir  
+* Copy  
+* Upload file  
+* Upload folder  
+* Drop from desktop  
+* Download zip  
+* Extract  
+* Chmod  
+* Move  
 Revision History  
 Help Options  
 Collaboration  
