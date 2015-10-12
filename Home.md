@@ -24,6 +24,7 @@ Tabs
 * Tooltips  
 * Hash changes  
 * Restore tabs  
+
 Preferences  
 Site  
 * New**  
@@ -35,10 +36,12 @@ Site
 * Download  
 * Master password  
 * Password prompt  
+
 Editor  
 * Restore folds  
 * Context menu  
-Syntax errors  
+* Syntax errors  
+
 GDrive  
 Collaboration  
 Autocomplete**  
@@ -62,6 +65,7 @@ Tree
 * Extract  
 * Chmod  
 * Move  
+
 Revision History  
 Help Options  
 Collaboration  
