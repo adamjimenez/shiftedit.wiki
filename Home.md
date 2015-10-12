@@ -1,7 +1,7 @@
 Stuff still to implement:
 
 Deployment*  
-Turbo mode*  
+~~Turbo mode~~  
 ~~Save as~~  
 Custom file associations  
 Recent files  
@@ -14,7 +14,7 @@ Queue saves
 Autosave  
 Menu bar  
 Tabs  
-* New tab page  
+~~* New tab page~~  
 * Context menu options  
 * Toolbar  
 * Drop from desktop  
@@ -73,4 +73,3 @@ Chat
 PHPMyadmin  
 Themes  
 Exit warning  
-
