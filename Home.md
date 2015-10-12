@@ -1,8 +1,8 @@
 Stuff still to implement:
 
 Deployment*  
-Save as*  
 Turbo mode*  
+~~Save as~~  
 Custom file associations  
 Recent files  
 File loading messages  
