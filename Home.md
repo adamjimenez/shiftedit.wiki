@@ -26,18 +26,18 @@ Tabs
 * Restore tabs  
 Preferences  
 Site  
-* 	New**  
-* 	Edit**  
-* 	Duplicate  
-* 	Delete  
-* 	Import  
-* 	Export  
-* 	Download  
-* 	Master password  
-* 	Password prompt  
+* New**  
+* Edit**  
+* Duplicate  
+* Delete  
+* Import  
+* Export  
+* Download  
+* Master password  
+* Password prompt  
 Editor  
-* 	Restore folds  
-* 	Context menu  
+* Restore folds  
+* Context menu  
 Syntax errors  
 GDrive  
 Collaboration  
