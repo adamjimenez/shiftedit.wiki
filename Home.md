@@ -20,7 +20,7 @@ Tabs
 * Drop from desktop  
 * Drop from tree  
 * Chrome style tab overflow  
-* Update browser tab title  
+* ~~Update browser tab title~~  
 * Tooltips  
 * Hash changes  
 * Restore tabs  
