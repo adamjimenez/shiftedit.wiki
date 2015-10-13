@@ -1,18 +1,18 @@
 Stuff still to implement:
 
 Deployment*  
+Menu bar*  
+Queue saves*  
+Cancel loading file*  
 ~~Turbo mode~~  
 ~~Save as~~  
 Custom file associations  
 Recent files  
 File loading messages  
-Cancel loading option  
 Save as check file exists  
-Save check changes  
+Save check modified  
 Save minified  
-Queue saves  
 Autosave  
-Menu bar  
 Tabs  
 * ~~New tab page~~  
 * Context menu options  
@@ -27,8 +27,8 @@ Tabs
 
 Preferences  
 Site  
-* New**  
-* Edit**  
+* New*  
+* Edit*  
 * Duplicate  
 * Delete  
 * Import  
