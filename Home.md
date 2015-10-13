@@ -21,7 +21,7 @@ Tabs
 * Drop from tree  
 * Chrome style tab overflow  
 * ~~Update browser tab title~~  
-* Tooltips  
+* ~~Tooltips~~  
 * Hash changes  
 * Restore tabs  
 
