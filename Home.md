@@ -15,7 +15,7 @@ Save minified
 Autosave  
 Tabs  
 * ~~New tab page~~  
-* Context menu options*  
+* ~~Context menu options~~  
 * Toolbar  
 * Drop from desktop  
 * Drop from tree  
