@@ -14,7 +14,7 @@ Queue saves
 Autosave  
 Menu bar  
 Tabs  
-~~* New tab page~~  
+* ~~New tab page~~  
 * Context menu options  
 * Toolbar  
 * Drop from desktop  
