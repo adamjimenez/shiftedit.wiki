@@ -1,4 +1,4 @@
-Stuff to implement (58):
+Stuff to implement (57):
 
 Deployment*  
 Menu bar*  
@@ -38,7 +38,7 @@ Site
 * Password prompt  
 
 Editor  
-* Restore folds  
+* ~~Restore folds~~  
 * Context menu  
 * Syntax errors  
 
