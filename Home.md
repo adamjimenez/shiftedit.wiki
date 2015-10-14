@@ -1,4 +1,4 @@
-Stuff still to implement:
+Stuff to implement:
 
 Deployment*  
 Menu bar*  
