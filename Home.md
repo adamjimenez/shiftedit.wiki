@@ -2,7 +2,7 @@ Stuff to implement:
 
 Deployment*  
 Menu bar*  
-Queue saves*  
+~~Queue saves~~  
 ~~Turbo mode~~  
 ~~Save as~~  
 Custom file associations  
