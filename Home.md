@@ -10,7 +10,7 @@ Recent files
 ~~File loading messages~~  
 ~~Cancel loading file~~  
 Save as check file exists  
-Save check modified  
+~~Save check modified~~  
 Save minified  
 Autosave  
 Tabs  
