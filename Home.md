@@ -1,4 +1,4 @@
-Stuff to implement (13/68):
+Stuff to implement (14/68):
 
 Deployment*  
 Menu bar*  
@@ -18,7 +18,7 @@ Tabs
 * ~~Context menu options~~  
 * Toolbar  
 * ~~Drop from desktop~~  
-* Drop from tree  
+* ~~Drop from tree~~  
 * Chrome style tab overflow  
 * ~~Update browser tab title~~  
 * ~~Tooltips~~  
