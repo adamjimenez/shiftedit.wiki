@@ -1,4 +1,4 @@
-Stuff to implement (12/68):
+Stuff to implement (13/68):
 
 Deployment*  
 Menu bar*  
@@ -23,7 +23,7 @@ Tabs
 * ~~Update browser tab title~~  
 * ~~Tooltips~~  
 * Hash changes  
-* Restore tabs  
+* ~~Restore tabs~~  
 
 Preferences  
 Site  
