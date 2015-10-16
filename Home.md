@@ -1,4 +1,4 @@
-Stuff to implement (17/68):
+Stuff to implement (18/69):
 
 Deployment*  
 Menu bar*  
@@ -54,7 +54,7 @@ Notes
 Snippets  
 Tree  
 * New file  
-* Rename  
+* ~~Rename~~  
 * ~~Delete~~  
 * Delete dir  
 * Copy  
@@ -65,6 +65,7 @@ Tree
 * Extract  
 * Chmod  
 * Move  
+* select only file part when renaming
 
 Revision History  
 Help Options  
