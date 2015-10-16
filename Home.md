@@ -1,4 +1,4 @@
-Stuff to implement (15/68):
+Stuff to implement (16/68):
 
 Deployment*  
 Menu bar*  
@@ -9,7 +9,7 @@ Custom file associations
 Recent files  
 ~~File loading messages~~  
 ~~Cancel loading file~~  
-Save as check file exists  
+~~Save as check file exists~~  
 ~~Save check modified~~  
 Save minified  
 Autosave  
