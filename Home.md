@@ -1,4 +1,4 @@
-Stuff to implement (14/68):
+Stuff to implement (15/68):
 
 Deployment*  
 Menu bar*  
@@ -35,7 +35,7 @@ Site
 * Export  
 * Download  
 * Master password  
-* Password prompt  
+* ~~Password prompt~~  
 
 Editor  
 * ~~Restore folds~~  
