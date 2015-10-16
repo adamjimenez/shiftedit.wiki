@@ -55,7 +55,7 @@ Snippets
 Tree  
 * New file  
 * Rename  
-* Delete  
+* ~~Delete~~  
 * Delete dir  
 * Copy  
 * Upload file  
