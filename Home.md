@@ -11,6 +11,7 @@ Tabs
 * ~~New tab page~~  
 * ~~Context menu options~~  
 * Toolbar  
+* Split View  
 * Custom file associations  
 * ~~Drop from desktop~~  
 * ~~Drop from tree~~  
@@ -45,7 +46,6 @@ Editor
 GDrive  
 Collaboration  
 Autocomplete  
-Split View  
 SSH  
 Preview  
 Find  
