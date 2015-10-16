@@ -1,4 +1,4 @@
-Stuff to implement (18/69):
+Stuff to implement (19/69):
 
 Deployment*  
 Menu bar*  
@@ -65,7 +65,7 @@ Tree
 * Extract  
 * Chmod  
 * Move  
-* select only file part when renaming
+* ~~Select only file part when renaming~~
 
 Revision History  
 Help Options  
