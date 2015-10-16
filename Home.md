@@ -1,4 +1,4 @@
-Stuff to implement (19/70):
+Stuff to implement (20/70):
 
 Deployment  
 Menu bar  
@@ -7,14 +7,6 @@ Menu bar
 * Themes  
 * Revision History  
 
-Recent files  
-~~Queue saves~~  
-~~Turbo mode~~  
-~~Save as~~  
-~~File loading messages~~  
-~~Cancel loading file~~  
-~~Save as check file exists~~  
-~~Save check modified~~ 
 Tabs  
 * ~~New tab page~~  
 * ~~Context menu options~~  
@@ -79,3 +71,13 @@ Tree
 
 Collaboration  
 * Chat  
+
+
+~~Recent files~~  
+~~Queue saves~~  
+~~Turbo mode~~  
+~~Save as~~  
+~~File loading messages~~  
+~~Cancel loading file~~  
+~~Save as check file exists~~  
+~~Save check modified~~  
