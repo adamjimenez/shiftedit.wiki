@@ -1,31 +1,38 @@
-Stuff to implement (19/69):
+Stuff to implement (19/70):
 
-Deployment*  
-Menu bar*  
+Deployment  
+Menu bar  
+* Save minified  
+* Help Options  
+* Themes  
+* Revision History  
+
+Recent files  
 ~~Queue saves~~  
 ~~Turbo mode~~  
 ~~Save as~~  
-Custom file associations  
-Recent files  
 ~~File loading messages~~  
 ~~Cancel loading file~~  
 ~~Save as check file exists~~  
-~~Save check modified~~  
-Save minified  
-Autosave  
+~~Save check modified~~ 
 Tabs  
 * ~~New tab page~~  
 * ~~Context menu options~~  
 * Toolbar  
+* Custom file associations  
 * ~~Drop from desktop~~  
 * ~~Drop from tree~~  
 * Chrome style tab overflow  
 * ~~Update browser tab title~~  
 * ~~Tooltips~~  
 * Hash changes  
+* Bookmark files  
 * ~~Restore tabs~~  
 
 Preferences  
+* Autosave  
+* Exit warning  
+
 Site  
 * New*  
 * Edit*  
@@ -35,6 +42,7 @@ Site
 * Export  
 * Download  
 * Master password  
+* PHPMyAdmin  
 * ~~Password prompt~~  
 
 Editor  
@@ -44,11 +52,11 @@ Editor
 
 GDrive  
 Collaboration  
-Autocomplete**  
+Autocomplete  
 Split View  
 SSH  
 Preview  
-Find**  
+Find  
 Functions  
 Notes  
 Snippets  
@@ -65,14 +73,9 @@ Tree
 * Extract  
 * Chmod  
 * Move  
+* Duplicate
 * ~~Select only file part when renaming~~
+* Reveal in file tree  
 
-Revision History  
-Help Options  
 Collaboration  
-Chat  
-PHPMyadmin  
-Themes  
-Exit warning  
-Bookmark files  
-Reveal in file tree  
+* Chat  
