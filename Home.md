@@ -71,7 +71,8 @@ Tree
 
 Collaboration  
 * Chat  
-* Keyboard Shortcuts
+
+Keyboard Shortcuts
 
 
 ~~Recent files~~  
