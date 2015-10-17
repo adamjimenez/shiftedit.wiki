@@ -1,8 +1,8 @@
-Stuff to implement (21/71):
+Stuff to implement (22/71):
 
 Deployment  
 Menu bar  
-* Save minified  
+* ~~Save minified~~  
 * ~~Help Options~~  
 * Themes  
 * Revision History  
