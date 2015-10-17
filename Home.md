@@ -1,4 +1,4 @@
-Stuff to implement (20/70):
+Stuff to implement (20/71):
 
 Deployment  
 Menu bar  
@@ -71,6 +71,7 @@ Tree
 
 Collaboration  
 * Chat  
+* Keyboard Shortcuts
 
 
 ~~Recent files~~  
