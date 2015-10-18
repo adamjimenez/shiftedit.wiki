@@ -25,6 +25,7 @@ Tabs
 Preferences  
 * Autosave  
 * Exit warning  
+* Notes  
 
 Site  
 * New*  
@@ -50,7 +51,6 @@ SSH
 Preview  
 Find  
 Functions  
-Notes  
 Snippets  
 Tree  
 * New file  
