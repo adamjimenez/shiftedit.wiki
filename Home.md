@@ -1,4 +1,4 @@
-Stuff to implement (22/71):
+Stuff to implement (23/71):
 
 Deployment  
 Menu bar  
@@ -56,7 +56,7 @@ Tree
 * New file  
 * ~~Rename~~  
 * ~~Delete~~  
-* Delete dir  
+* ~~Delete dir~~  
 * Copy  
 * Upload file  
 * Upload folder  
