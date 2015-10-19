@@ -1,4 +1,4 @@
-Stuff to implement (23/71):
+Stuff to implement (24/71):
 
 Deployment  
 Menu bar  
@@ -42,7 +42,7 @@ Site
 Editor  
 * ~~Restore folds~~  
 * Context menu  
-* Syntax errors  
+* ~~Syntax errors~~  
 
 GDrive  
 Collaboration  
