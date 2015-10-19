@@ -1,4 +1,4 @@
-Stuff to implement (25/71):
+Stuff to implement (26/71):
 
 Deployment  
 Menu bar  
@@ -10,7 +10,7 @@ Tabs
 * ~~New tab page~~  
 * ~~Context menu options~~  
 * ~~Toolbar~~  
-* Split View  
+* ~~Split View~~  
 * Custom file associations  
 * ~~Drop from desktop~~  
 * ~~Drop from tree~~  
