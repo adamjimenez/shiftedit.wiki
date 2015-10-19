@@ -4,7 +4,6 @@ Deployment
 Menu bar  
 * ~~Save minified~~  
 * ~~Help Options~~  
-* Themes  
 * Revision History  
 
 Tabs  
@@ -26,6 +25,7 @@ Preferences
 * Autosave  
 * Exit warning  
 * Notes  
+* Themes  
 
 Site  
 * New*  
