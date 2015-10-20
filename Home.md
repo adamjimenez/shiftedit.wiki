@@ -6,7 +6,7 @@ Menu bar
 * ~~Help Options~~  
 * ~~download~~
 * ~~revert to original~~
-* open  
+* ~~open~~  
 * upload  
 * ~~edit options~~
 * ~~selection options~~
