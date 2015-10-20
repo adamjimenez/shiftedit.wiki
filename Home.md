@@ -1,4 +1,4 @@
-Stuff to implement (30/82):
+Stuff to implement (31/82):
 
 Deployment  
 Menu bar  
@@ -54,7 +54,7 @@ Site
 * restart  
 
 Editor  
-* Context menu  
+* ~~Context menu~~  
 * Autocomplete  
 * ~~Restore folds~~  
 * ~~Syntax errors~~  
