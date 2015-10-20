@@ -1,4 +1,4 @@
-Stuff to implement (32/80):
+Stuff to implement (33/80):
 
 Deployment  
 Menu bar  
@@ -11,7 +11,7 @@ Menu bar
 * ~~edit options~~
 * ~~selection options~~
 * Revision History  
-* print
+* ~~print~~
 
 Tabs  
 * Chrome style tab overflow  
