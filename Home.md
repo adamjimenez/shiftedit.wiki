@@ -1,4 +1,4 @@
-Stuff to implement (34/80):
+Stuff to implement (35/80):
 
 Deployment  
 Menu bar  
@@ -7,7 +7,7 @@ Menu bar
 * ~~download~~
 * ~~revert to original~~
 * ~~open~~  
-* upload  
+* ~~upload~~  
 * ~~edit options~~
 * ~~selection options~~
 * Revision History  
