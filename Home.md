@@ -1,4 +1,4 @@
-Stuff to implement (28/76):
+Stuff to implement (28/78):
 
 Deployment  
 Menu bar  
@@ -25,6 +25,7 @@ Tabs
 * ~~Restore tabs~~  
 
 Preferences  
+* Edit preferences
 * Autosave  
 * Exit warning  
 * Notes  
@@ -45,6 +46,8 @@ Site
 * share  
 * Collaboration  
 * chat  
+* ssh terminal  
+* restart  
 
 Editor  
 * Context menu  
