@@ -1,4 +1,4 @@
-Stuff to implement (31/82):
+Stuff to implement (31/79):
 
 Deployment  
 Menu bar  
