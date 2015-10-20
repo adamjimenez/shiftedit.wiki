@@ -1,4 +1,4 @@
-Stuff to implement (31/79):
+Stuff to implement (32/80):
 
 Deployment  
 Menu bar  
@@ -17,6 +17,7 @@ Tabs
 * Chrome style tab overflow  
 * Hash changes  
 * Bookmark files  
+* default file text
 * ~~New tab page~~  
 * ~~Context menu options~~  
 * ~~Toolbar~~  
@@ -82,7 +83,7 @@ Preview
 Find  
 Functions  
 Snippets  
-Keyboard Shortcuts
+~~Keyboard Shortcuts~~
 
 
 ~~Recent files~~  
