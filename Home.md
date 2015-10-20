@@ -1,24 +1,27 @@
-Stuff to implement (26/71):
+Stuff to implement (26/76):
 
 Deployment  
 Menu bar  
 * ~~Save minified~~  
 * ~~Help Options~~  
+* download
+* revert
+* edit options
+* view options
 * Revision History  
 
 Tabs  
+* Chrome style tab overflow  
+* Hash changes  
+* Bookmark files  
 * ~~New tab page~~  
 * ~~Context menu options~~  
 * ~~Toolbar~~  
 * ~~Split View~~  
-* Custom file associations  
 * ~~Drop from desktop~~  
 * ~~Drop from tree~~  
-* Chrome style tab overflow  
 * ~~Update browser tab title~~  
 * ~~Tooltips~~  
-* Hash changes  
-* Bookmark files  
 * ~~Restore tabs~~  
 
 Preferences  
@@ -26,6 +29,7 @@ Preferences
 * Exit warning  
 * Notes  
 * Themes  
+* Custom file associations  
 
 Site  
 * New*  
@@ -38,20 +42,16 @@ Site
 * Master password  
 * PHPMyAdmin  
 * ~~Password prompt~~  
+* share  
+* Collaboration  
+* chat  
 
 Editor  
-* ~~Restore folds~~  
 * Context menu  
+* Autocomplete  
+* ~~Restore folds~~  
 * ~~Syntax errors~~  
 
-GDrive  
-Collaboration  
-Autocomplete  
-SSH  
-Preview  
-Find  
-Functions  
-Snippets  
 Tree  
 * New file  
 * ~~Rename~~  
@@ -67,11 +67,14 @@ Tree
 * Move  
 * Duplicate
 * ~~Select only file part when renaming~~
-* Reveal in file tree  
+* Reveal in file tree
+* GDrive    
 
-Collaboration  
-* Chat  
-
+SSH  
+Preview  
+Find  
+Functions  
+Snippets  
 Keyboard Shortcuts
 
 
