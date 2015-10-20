@@ -10,7 +10,6 @@ Menu bar
 * upload  
 * ~~edit options~~
 * ~~selection options~~
-* view options
 * Revision History  
 * print
 
@@ -35,6 +34,7 @@ Preferences
 * Notes  
 * Themes  
 * Custom file associations  
+* view options
 
 Site  
 * New*  
