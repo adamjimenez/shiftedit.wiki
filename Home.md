@@ -1,10 +1,10 @@
-Stuff to implement (26/76):
+Stuff to implement (27/76):
 
 Deployment  
 Menu bar  
 * ~~Save minified~~  
 * ~~Help Options~~  
-* download
+* ~~download~~
 * revert
 * edit options
 * view options
