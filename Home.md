@@ -38,8 +38,8 @@ Preferences
 * view options
 
 Site  
-* New*  
-* Edit*  
+* New  
+* Edit  
 * Duplicate  
 * Delete  
 * Import  
