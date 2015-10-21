@@ -1,4 +1,4 @@
-Stuff to implement (35/80):
+Stuff to implement (36/80):
 
 Deployment  
 Menu bar  
@@ -46,7 +46,7 @@ Site
 * Export  
 * Download  
 * Master password  
-* PHPMyAdmin  
+* ~~PHPMyAdmin~~  
 * ~~Password prompt~~  
 * share  
 * Collaboration  
