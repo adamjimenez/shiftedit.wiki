@@ -35,7 +35,7 @@ Preferences
 * Notes  
 * Themes  
 * Custom file associations  
-* view options
+* View options
 
 Site  
 * New  
