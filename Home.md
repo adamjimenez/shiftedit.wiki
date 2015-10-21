@@ -52,7 +52,7 @@ Site
 * Collaboration  
 * Chat  
 * SSH terminal  
-* Restart  
+* ~~Reboot~~  
 
 Editor  
 * ~~Context menu~~  
