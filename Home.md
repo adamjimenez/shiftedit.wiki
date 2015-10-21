@@ -1,4 +1,4 @@
-Stuff to implement (40/80):
+Stuff to implement (40/81):
 
 Deployment  
 Menu bar  
@@ -77,6 +77,7 @@ Tree
 * ~~Select only file part when renaming~~
 * Reveal in file tree
 * GDrive    
+* Edit in new tab  
 
 SSH  
 Preview  
