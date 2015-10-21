@@ -17,7 +17,7 @@ Tabs
 * Chrome style tab overflow  
 * Hash changes  
 * Bookmark files  
-* default file text
+* Default file text
 * ~~New tab page~~  
 * ~~Context menu options~~  
 * ~~Toolbar~~  
@@ -48,11 +48,11 @@ Site
 * Master password  
 * ~~PHPMyAdmin~~  
 * ~~Password prompt~~  
-* share  
+* Share  
 * Collaboration  
 * chat  
-* ssh terminal  
-* restart  
+* SSH terminal  
+* Restart  
 
 Editor  
 * ~~Context menu~~  
