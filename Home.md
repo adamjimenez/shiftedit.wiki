@@ -50,7 +50,7 @@ Site
 * ~~Password prompt~~  
 * Share  
 * Collaboration  
-* chat  
+* Chat  
 * SSH terminal  
 * Restart  
 
