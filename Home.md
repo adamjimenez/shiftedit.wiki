@@ -4,14 +4,14 @@ Deployment
 Menu bar  
 * ~~Save minified~~  
 * ~~Help Options~~  
-* ~~download~~
-* ~~revert to original~~
-* ~~open~~  
-* ~~upload~~  
-* ~~edit options~~
-* ~~selection options~~
-* Revision History  
-* ~~print~~
+* ~~Download~~
+* ~~Revert to original~~
+* ~~Open~~  
+* ~~Upload~~  
+* ~~Edit options~~
+* ~~Selection options~~ 
+* ~~Print~~
+* Revision History 
 
 Tabs  
 * Chrome style tab overflow  
