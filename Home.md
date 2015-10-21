@@ -81,7 +81,7 @@ Tree
 SSH  
 Preview  
 Find  
-Functions  
+Functions panel  
 Snippets  
 ~~Keyboard Shortcuts~~
 
