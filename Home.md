@@ -1,4 +1,4 @@
-Stuff to implement (38/80):
+Stuff to implement (39/80):
 
 Deployment  
 Menu bar  
@@ -44,7 +44,7 @@ Site
 * ~~Delete~~  
 * Import  
 * ~~Export~~  
-* Download  
+* ~~Download revisions~~  
 * Master password  
 * ~~PHPMyAdmin~~  
 * ~~Password prompt~~  
