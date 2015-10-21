@@ -1,4 +1,4 @@
-Stuff to implement (40/81):
+Stuff to implement (42/81):
 
 Deployment  
 Menu bar  
@@ -15,9 +15,9 @@ Menu bar
 
 Tabs  
 * Chrome style tab overflow  
-* Hash changes  
-* Bookmark files  
 * Default file text
+* ~~Hash changes~~  
+* ~~Bookmark files~~  
 * ~~New tab page~~  
 * ~~Context menu options~~  
 * ~~Toolbar~~  
