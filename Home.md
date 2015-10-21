@@ -1,4 +1,4 @@
-Stuff to implement (36/80):
+Stuff to implement (37/80):
 
 Deployment  
 Menu bar  
@@ -41,7 +41,7 @@ Site
 * New  
 * Edit  
 * Duplicate  
-* Delete  
+* ~~Delete~~  
 * Import  
 * Export  
 * Download  
