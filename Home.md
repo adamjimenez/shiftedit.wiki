@@ -79,12 +79,13 @@ Tree
 * GDrive    
 * Edit in new tab  
 
-SSH  
-Preview  
-Find  
-Functions panel  
-Snippets  
-~~Keyboard Shortcuts~~
+Tab panels  
+* SSH  
+* Preview  
+* Find  
+* Functions panel  
+* Snippets  
+* ~~Keyboard Shortcuts~~
 
 
 ~~Recent files~~  
