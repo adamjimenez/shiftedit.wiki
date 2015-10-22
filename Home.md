@@ -1,4 +1,4 @@
-Stuff to implement (42/81):
+Stuff to implement (43/81):
 
 Deployment  
 Menu bar  
@@ -41,13 +41,13 @@ Site
 * New  
 * Edit  
 * Duplicate  
-* Import   
 * Master password  
 * Share  
 * Collaboration  
 * Chat  
 * SSH terminal  
 * ~~Delete~~  
+* ~~Import~~   
 * ~~Export~~  
 * ~~Download revisions~~ 
 * ~~PHPMyAdmin~~  
