@@ -2,6 +2,7 @@ Stuff to implement (42/81):
 
 Deployment  
 Menu bar  
+* Revision History 
 * ~~Save minified~~  
 * ~~Help Options~~  
 * ~~Download~~
@@ -11,7 +12,6 @@ Menu bar
 * ~~Edit options~~
 * ~~Selection options~~ 
 * ~~Print~~
-* Revision History 
 
 Tabs  
 * Chrome style tab overflow  
@@ -41,30 +41,27 @@ Site
 * New  
 * Edit  
 * Duplicate  
-* ~~Delete~~  
-* Import  
-* ~~Export~~  
-* ~~Download revisions~~  
+* Import   
 * Master password  
-* ~~PHPMyAdmin~~  
-* ~~Password prompt~~  
 * Share  
 * Collaboration  
 * Chat  
 * SSH terminal  
+* ~~Delete~~  
+* ~~Export~~  
+* ~~Download revisions~~ 
+* ~~PHPMyAdmin~~  
+* ~~Password prompt~~  
 * ~~Reboot~~  
 
 Editor  
-* ~~Context menu~~  
 * Autocomplete  
+* ~~Context menu~~  
 * ~~Restore folds~~  
 * ~~Syntax errors~~  
 
 Tree  
 * New file  
-* ~~Rename~~  
-* ~~Delete~~  
-* ~~Delete dir~~  
 * Copy  
 * Upload file  
 * Upload folder  
@@ -74,10 +71,13 @@ Tree
 * Chmod  
 * Move  
 * Duplicate
-* ~~Select only file part when renaming~~
 * Reveal in file tree
 * GDrive    
 * Edit in new tab  
+* ~~Rename~~  
+* ~~Delete~~  
+* ~~Delete dir~~  
+* ~~Select only file part when renaming~~
 
 Tab panels  
 * SSH  
