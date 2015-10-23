@@ -1,9 +1,9 @@
-Stuff to implement (53/86):
+Stuff to implement (53/87):
 
 Deployment  
 
 Preferences  
-* Edit preferences
+* **Edit preferences**
 * Autosave  
 * Exit warning  
 * Notes  
@@ -12,8 +12,8 @@ Preferences
 * View options
 
 Tree  
-* New file  
-* Copy  
+* **New file**  
+* Upload by url
 * Upload file  
 * Upload folder  
 * Drop from desktop  
@@ -21,6 +21,7 @@ Tree
 * Extract  
 * Chmod  
 * Move  
+* Copy  
 * Duplicate
 * Reveal in file tree
 * GDrive    
@@ -31,11 +32,11 @@ Tree
 * ~~Select only file part when renaming~~
 
 Site  
-* Master password  
-* Share  
+* **Share**  
 * Collaboration  
 * Chat  
 * SSH terminal  
+* Master password  
 * ~~New~~  
 * ~~Edit~~  
 * ~~Duplicate~~  
@@ -53,15 +54,15 @@ Site
 * ~~Reboot~~  
 
 Tab panels  
-* SSH  
+* **SSH**  
 * Preview  
-* Find  
+* **Find**  
 * Snippets  
 * ~~Definitions panel~~  
 * ~~Keyboard shortcuts~~
 
 Menu bar  
-* Revision History 
+* **Revision History** 
 * ~~Save minified~~  
 * ~~Help Options~~  
 * ~~Download~~
@@ -74,7 +75,7 @@ Menu bar
 
 Tabs  
 * Chrome style tab overflow  
-* Default file text
+* **Default file text**
 * ~~Hash changes~~  
 * ~~Bookmark files~~  
 * ~~New tab page~~  
