@@ -1,4 +1,4 @@
-Stuff to implement (51/86):
+Stuff to implement (52/86):
 
 Deployment  
 Menu bar  
@@ -88,9 +88,9 @@ Tab panels
 * SSH  
 * Preview  
 * Find  
-* Functions panel  
 * Snippets  
-* ~~Keyboard Shortcuts~~
+* ~~Definitions panel~~  
+* ~~Keyboard shortcuts~~
 
 
 ~~Recent files~~  
