@@ -38,6 +38,11 @@ Preferences
 * View options
 
 Site  
+* Master password  
+* Share  
+* Collaboration  
+* Chat  
+* SSH terminal  
 * ~~New~~  
 * ~~Edit~~  
 * ~~Duplicate~~  
@@ -46,11 +51,6 @@ Site
 * ~~Git combo~~
 * ~~Dropbox auth~~
 * ~~Gdrive auth~~
-* Master password  
-* Share  
-* Collaboration  
-* Chat  
-* SSH terminal  
 * ~~Delete~~  
 * ~~Import~~   
 * ~~Export~~  
