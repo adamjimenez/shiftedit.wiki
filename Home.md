@@ -1,4 +1,4 @@
-Stuff to implement (45/86):
+Stuff to implement (48/86):
 
 Deployment  
 Menu bar  
@@ -41,10 +41,10 @@ Site
 * ~~New~~  
 * ~~Edit~~  
 * Duplicate  
-* Connect button
+* ~~Connect button~~
 * Choose folder
-* Git combo
-* Dropbox auth
+* ~~Git combo~~
+* ~~Dropbox auth~~
 * Gdrive auth
 * Master password  
 * Share  
