@@ -1,4 +1,4 @@
-# Stuff to implement (54/86)
+# To implement (54/86)
 
 Deployment  
 
