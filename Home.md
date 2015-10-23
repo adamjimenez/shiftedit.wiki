@@ -1,4 +1,4 @@
-# Stuff to implement (54/87)
+# Stuff to implement (54/86)
 
 Deployment  
 
@@ -74,7 +74,6 @@ Menu bar
 * ~~Print~~
 
 Tabs  
-* Chrome style tab overflow  
 * **Default file text**
 * ~~Hash changes~~  
 * ~~Bookmark files~~  
