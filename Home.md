@@ -32,7 +32,7 @@ Tree
 * ~~Select only file part when renaming~~
 
 Site  
-* Collaboration  
+* **Collaboration**  
 * Chat  
 * SSH terminal  
 * Master password  
