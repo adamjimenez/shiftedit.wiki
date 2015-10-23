@@ -1,6 +1,65 @@
-Stuff to implement (52/86):
+Stuff to implement (53/86):
 
 Deployment  
+
+Preferences  
+* Edit preferences
+* Autosave  
+* Exit warning  
+* Notes  
+* Themes  
+* Custom file associations  
+* View options
+
+Tree  
+* New file  
+* Copy  
+* Upload file  
+* Upload folder  
+* Drop from desktop  
+* Download zip  
+* Extract  
+* Chmod  
+* Move  
+* Duplicate
+* Reveal in file tree
+* GDrive    
+* Edit in new tab  
+* ~~Rename~~  
+* ~~Delete~~  
+* ~~Delete dir~~  
+* ~~Select only file part when renaming~~
+
+Site  
+* Master password  
+* Share  
+* Collaboration  
+* Chat  
+* SSH terminal  
+* ~~New~~  
+* ~~Edit~~  
+* ~~Duplicate~~  
+* ~~Connect button~~
+* ~~Choose folder~~
+* ~~Git combo~~
+* ~~Dropbox auth~~
+* ~~Gdrive auth~~
+* ~~Delete~~  
+* ~~Import~~   
+* ~~Export~~  
+* ~~Download revisions~~ 
+* ~~PHPMyAdmin~~  
+* ~~Password prompt~~  
+* ~~Reboot~~  
+
+Tab panels  
+* SSH  
+* Preview  
+* Find  
+* Snippets  
+* ~~Definitions panel~~  
+* ~~Keyboard shortcuts~~
+
 Menu bar  
 * Revision History 
 * ~~Save minified~~  
@@ -28,70 +87,11 @@ Tabs
 * ~~Tooltips~~  
 * ~~Restore tabs~~  
 
-Preferences  
-* Edit preferences
-* Autosave  
-* Exit warning  
-* Notes  
-* Themes  
-* Custom file associations  
-* View options
-
-Site  
-* Master password  
-* Share  
-* Collaboration  
-* Chat  
-* SSH terminal  
-* ~~New~~  
-* ~~Edit~~  
-* ~~Duplicate~~  
-* ~~Connect button~~
-* ~~Choose folder~~
-* ~~Git combo~~
-* ~~Dropbox auth~~
-* ~~Gdrive auth~~
-* ~~Delete~~  
-* ~~Import~~   
-* ~~Export~~  
-* ~~Download revisions~~ 
-* ~~PHPMyAdmin~~  
-* ~~Password prompt~~  
-* ~~Reboot~~  
-
 Editor  
-* Autocomplete  
+* ~~Autocomplete~~  
 * ~~Context menu~~  
 * ~~Restore folds~~  
 * ~~Syntax errors~~  
-
-Tree  
-* New file  
-* Copy  
-* Upload file  
-* Upload folder  
-* Drop from desktop  
-* Download zip  
-* Extract  
-* Chmod  
-* Move  
-* Duplicate
-* Reveal in file tree
-* GDrive    
-* Edit in new tab  
-* ~~Rename~~  
-* ~~Delete~~  
-* ~~Delete dir~~  
-* ~~Select only file part when renaming~~
-
-Tab panels  
-* SSH  
-* Preview  
-* Find  
-* Snippets  
-* ~~Definitions panel~~  
-* ~~Keyboard shortcuts~~
-
 
 ~~Recent files~~  
 ~~Queue saves~~  
