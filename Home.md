@@ -55,8 +55,8 @@ Site
 
 Tab panels  
 * **SSH**  
-* Preview  
 * **Find**  
+* Preview  
 * Snippets  
 * ~~Definitions panel~~  
 * ~~Keyboard shortcuts~~
