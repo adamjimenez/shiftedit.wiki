@@ -1,4 +1,4 @@
-# Stuff to implement (53/87)
+# Stuff to implement (54/87)
 
 Deployment  
 
@@ -32,11 +32,11 @@ Tree
 * ~~Select only file part when renaming~~
 
 Site  
-* **Share**  
 * Collaboration  
 * Chat  
 * SSH terminal  
 * Master password  
+* ~~Share~~  
 * ~~New~~  
 * ~~Edit~~  
 * ~~Duplicate~~  
