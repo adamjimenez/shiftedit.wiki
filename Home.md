@@ -62,18 +62,6 @@ Tab panels
 * ~~Definitions panel~~  
 * ~~Keyboard shortcuts~~
 
-Menu bar  
-* ~~Revision History~~ 
-* ~~Save minified~~  
-* ~~Help Options~~  
-* ~~Download~~
-* ~~Revert to original~~
-* ~~Open~~  
-* ~~Upload~~  
-* ~~Edit options~~
-* ~~Selection options~~ 
-* ~~Print~~
-
 Tabs  
 * **Default file text**
 * ~~Hash changes~~  
@@ -87,6 +75,18 @@ Tabs
 * ~~Update browser tab title~~  
 * ~~Tooltips~~  
 * ~~Restore tabs~~  
+
+Menu bar  
+* ~~Revision History~~ 
+* ~~Save minified~~  
+* ~~Help Options~~  
+* ~~Download~~
+* ~~Revert to original~~
+* ~~Open~~  
+* ~~Upload~~  
+* ~~Edit options~~
+* ~~Selection options~~ 
+* ~~Print~~
 
 Editor  
 * ~~Autocomplete~~  
