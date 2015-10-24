@@ -1,6 +1,4 @@
-# To implement (58/87)
-
-Deployment  
+# To implement (58/86)
 
 Preferences  
 * **Edit preferences**
