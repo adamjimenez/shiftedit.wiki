@@ -1,4 +1,4 @@
-# To implement (55/87)
+# To implement (56/87)
 
 Deployment  
 
@@ -33,7 +33,7 @@ Tree
 
 Site  
 * ~~Collaboration~~  
-* Collaborator buttons
+* ~~Collaborator cursors~~
 * Chat  
 * SSH terminal  
 * Master password  
