@@ -1,4 +1,4 @@
-# To implement (57/87)
+# To implement (58/87)
 
 Deployment  
 
@@ -32,9 +32,9 @@ Tree
 * ~~Select only file part when renaming~~
 
 Site  
-* **Chat**  
 * SSH terminal  
 * Master password  
+* ~~Chat~~
 * ~~Collaboration~~  
 * ~~Collaborator cursors~~
 * ~~Share~~  
