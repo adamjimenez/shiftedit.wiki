@@ -1,4 +1,4 @@
-# To implement (58/86)
+# To implement (59/86)
 
 Preferences  
 * **Edit preferences**
@@ -53,10 +53,10 @@ Site
 * ~~Reboot~~  
 
 Tab panels  
-* **SSH**  
 * **Find**  
 * Preview  
 * Snippets  
+* ~~SSH~~  
 * ~~Definitions panel~~  
 * ~~Keyboard shortcuts~~
 
