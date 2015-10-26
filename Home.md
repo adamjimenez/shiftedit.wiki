@@ -53,9 +53,9 @@ Site
 * ~~Reboot~~  
 
 Tab panels  
-* **Find**  
 * Preview  
 * Snippets  
+* ~~Find~~  
 * ~~SSH~~  
 * ~~Definitions panel~~  
 * ~~Keyboard shortcuts~~
