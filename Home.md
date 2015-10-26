@@ -1,5 +1,7 @@
 # To implement (61/86)
 
+* **Preview**  
+
 Preferences  
 * **Edit preferences**
 * Autosave  
@@ -8,6 +10,8 @@ Preferences
 * Themes  
 * Custom file associations  
 * View options
+* Master password  
+* **Default file text**
 
 Tree  
 * **New file**  
@@ -23,6 +27,7 @@ Tree
 * Duplicate
 * Reveal in file tree
 * GDrive    
+* Snippets  
 * Edit in new tab  
 * ~~Rename~~  
 * ~~Delete~~  
@@ -30,7 +35,6 @@ Tree
 * ~~Select only file part when renaming~~
 
 Site   
-* Master password  
 * ~~SSH terminal~~ 
 * ~~Chat~~
 * ~~Collaboration~~  
@@ -53,15 +57,12 @@ Site
 * ~~Reboot~~  
 
 Tab panels  
-* **Preview**  
-* Snippets  
 * ~~Find~~  
 * ~~SSH~~  
 * ~~Definitions panel~~  
 * ~~Keyboard shortcuts~~
 
 Tabs  
-* **Default file text**
 * ~~Hash changes~~  
 * ~~Bookmark files~~  
 * ~~New tab page~~  
