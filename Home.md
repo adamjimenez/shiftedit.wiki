@@ -53,7 +53,7 @@ Site
 * ~~Reboot~~  
 
 Tab panels  
-* Preview  
+* **Preview**  
 * Snippets  
 * ~~Find~~  
 * ~~SSH~~  
