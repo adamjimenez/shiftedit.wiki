@@ -1,4 +1,4 @@
-# To implement (59/86)
+# To implement (60/86)
 
 Preferences  
 * **Edit preferences**
@@ -29,9 +29,9 @@ Tree
 * ~~Delete dir~~  
 * ~~Select only file part when renaming~~
 
-Site  
-* **SSH terminal**  
+Site   
 * Master password  
+* ~~SSH terminal~~ 
 * ~~Chat~~
 * ~~Collaboration~~  
 * ~~Collaborator cursors~~
