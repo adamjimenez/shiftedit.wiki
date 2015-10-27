@@ -1,4 +1,4 @@
-# To implement (62/86)
+# To implement (63/86)
 
 * **Preview**  
 
@@ -19,7 +19,6 @@ Tree
 * Upload folder  
 * Drop from desktop  
 * Download zip  
-* Extract  
 * Chmod  
 * Move  
 * Copy  
@@ -30,6 +29,7 @@ Tree
 * Edit in new tab
   
 
+* ~~Extract~~  
 * ~~New file~~
 * ~~Rename~~
 * ~~Delete~~
