@@ -27,9 +27,8 @@ Tree
 * GDrive
 * Snippets
 * Edit in new tab
-  
 
-* ~~Extract~~  
+* ~~Extract~~
 * ~~New file~~
 * ~~Rename~~
 * ~~Delete~~
