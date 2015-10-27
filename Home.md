@@ -25,9 +25,10 @@ Tree
 * Copy  
 * Duplicate
 * Reveal in file tree
-* GDrive    
+* GDrive
 * Snippets
 * Edit in new tab
+
 
 * ~~New file~~
 * ~~Rename~~
