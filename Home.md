@@ -29,8 +29,7 @@ Tree
 * Snippets  
 * Edit in new tab  
 
-
-* ~~New file~~  
+* ~~New file~~
 * ~~Rename~~  
 * ~~Delete~~  
 * ~~Delete dir~~  
