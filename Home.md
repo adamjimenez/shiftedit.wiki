@@ -14,7 +14,7 @@ Preferences
 * **Default file text**
 
 Tree  
-* !!Upload by url!!
+* **Upload by url**
 * Upload file  
 * Upload folder  
 * Drop from desktop  
