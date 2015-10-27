@@ -18,7 +18,6 @@ Tree
 * Upload file  
 * Upload folder  
 * Drop from desktop  
-* Download zip  
 * Chmod  
 * Move  
 * Copy  
@@ -27,8 +26,9 @@ Tree
 * GDrive
 * Snippets
 * Edit in new tab
+* Extract
 
-* ~~Extract~~
+* ~~Download zip~~
 * ~~New file~~
 * ~~Rename~~
 * ~~Delete~~
