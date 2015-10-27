@@ -26,7 +26,7 @@ Tree
 * Duplicate
 * Reveal in file tree
 * GDrive    
-* Snippets  
+* Snippets
 * Edit in new tab
 
 * ~~New file~~
