@@ -27,12 +27,12 @@ Tree
 * Reveal in file tree
 * GDrive    
 * Snippets  
-* Edit in new tab  
+* Edit in new tab
 
 * ~~New file~~
-* ~~Rename~~  
-* ~~Delete~~  
-* ~~Delete dir~~  
+* ~~Rename~~
+* ~~Delete~~
+* ~~Delete dir~~
 * ~~Select only file part when renaming~~
 
 Site   
