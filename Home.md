@@ -1,4 +1,4 @@
-# To implement (66/87)
+# To implement (67/87)
 
 * **Preview**  
 
@@ -16,7 +16,6 @@ Preferences
 Tree
 * **Upload by url**
 * Upload folder
-* Drop from desktop
 * Chmod
 * Move
 * Copy
@@ -26,6 +25,7 @@ Tree
 * Snippets
 * Edit in new tab
 
+* ~~Drop from desktop~~
 * ~~Upload file~~
 * ~~Download~~
 * ~~Extract~~
