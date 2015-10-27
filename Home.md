@@ -1,4 +1,4 @@
-# To implement (61/86)
+# To implement (62/86)
 
 * **Preview**  
 
@@ -14,8 +14,7 @@ Preferences
 * **Default file text**
 
 Tree  
-* **New file**  
-* Upload by url
+* !!Upload by url!!
 * Upload file  
 * Upload folder  
 * Drop from desktop  
@@ -29,6 +28,7 @@ Tree
 * GDrive    
 * Snippets  
 * Edit in new tab  
+* ~~New file~~  
 * ~~Rename~~  
 * ~~Delete~~  
 * ~~Delete dir~~  
