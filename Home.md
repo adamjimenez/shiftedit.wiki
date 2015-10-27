@@ -1,4 +1,4 @@
-# To implement (63/86)
+# To implement (64/86)
 
 * **Preview**  
 
@@ -26,8 +26,8 @@ Tree
 * GDrive
 * Snippets
 * Edit in new tab
-* Extract
 
+* ¬¬Extract¬¬
 * ~~Download zip~~
 * ~~New file~~
 * ~~Rename~~
