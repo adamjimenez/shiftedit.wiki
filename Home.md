@@ -13,21 +13,21 @@ Preferences
 * Master password  
 * **Default file text**
 
-Tree  
+Tree
 * **Upload by url**
-* Upload file  
-* Upload folder  
-* Drop from desktop  
-* Chmod  
-* Move  
-* Copy  
+* Upload file
+* Upload folder
+* Drop from desktop
+* Chmod
+* Move
+* Copy
 * Duplicate
 * Reveal in file tree
 * GDrive
 * Snippets
 * Edit in new tab
 
-* ¬¬Extract¬¬
+* ~~Extract~~
 * ~~Download zip~~
 * ~~New file~~
 * ~~Rename~~
