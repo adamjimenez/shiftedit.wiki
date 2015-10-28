@@ -1,4 +1,4 @@
-# To implement (68/88)
+# To implement (69/88)
 
 * **Preview**  
 
@@ -15,7 +15,6 @@ Preferences
 
 Tree
 * **Upload by url**
-* Upload folder
 * Chmod
 * Move
 * Copy
@@ -25,7 +24,7 @@ Tree
 * Snippets
 * Edit in new tab
 * ~~size, date, perms columns~~
-
+* ~~Upload folder~~
 * ~~Drop from desktop~~
 * ~~Upload file~~
 * ~~Download~~
