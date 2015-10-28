@@ -1,4 +1,4 @@
-# To implement (67/88)
+# To implement (68/88)
 
 * **Preview**  
 
@@ -24,7 +24,7 @@ Tree
 * GDrive
 * Snippets
 * Edit in new tab
-* size, date, perms columns
+* ~~size, date, perms columns~~
 
 * ~~Drop from desktop~~
 * ~~Upload file~~
