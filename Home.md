@@ -23,6 +23,7 @@ Tree
 * GDrive
 * Snippets
 * Edit in new tab
+
 * ~~size, date, perms columns~~
 * ~~Upload folder~~
 * ~~Drop from desktop~~
