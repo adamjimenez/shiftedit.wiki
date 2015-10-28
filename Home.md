@@ -14,7 +14,6 @@ Preferences
 * **Default file text**
 
 Tree
-* Chmod
 * Move
 * Copy
 * Duplicate
@@ -23,6 +22,7 @@ Tree
 * Snippets
 * Edit in new tab
 
+* ~~Chmod~~
 * ~~Upload by url~~
 * ~~size, date, perms columns~~
 * ~~Upload folder~~
