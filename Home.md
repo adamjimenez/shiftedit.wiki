@@ -1,13 +1,13 @@
-# To implement (77/88)
+# To implement (78/88)
 
 * Preview  
 
 Preferences  
 * **Apply editor preferences** 
-* **Custom file associations**  
 * View options
 * Master password  
 * Default file text
+* ~~Custom file associations~~  
 * ~~Skins~~
 * ~~Notes~~
 * ~~Autosave~~  
