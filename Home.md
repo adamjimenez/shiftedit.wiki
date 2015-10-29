@@ -1,4 +1,4 @@
-# To implement (78/88)
+# To implement (78/89)
 
 * Preview  
 
@@ -7,6 +7,7 @@ Preferences
 * View options
 * Master password  
 * Default file text
+* code theme
 
 
 * ~~Custom file associations~~  
