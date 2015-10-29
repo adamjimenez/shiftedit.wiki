@@ -4,12 +4,12 @@
 
 Preferences  
 * **Edit preferences**
-* **Notes**  
 * **Skins**  
 * **Custom file associations**  
 * View options
 * Master password  
 * Default file text
+* ~~Notes~~
 * ~~Autosave~~  
 * ~~Exit warning~~
 
