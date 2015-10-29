@@ -1,17 +1,17 @@
-# To implement (73/88)
+# To implement (74/88)
 
-* **Preview**  
+* Preview  
 
 Preferences  
 * **Edit preferences**
-* Autosave  
-* Exit warning  
-* Notes  
-* Themes  
-* Custom file associations  
+* **Autosave**  
+* **Notes**  
+* **Skins**  
+* **Custom file associations**  
 * View options
 * Master password  
-* **Default file text**
+* Default file text
+* ~~Exit warning~~
 
 Tree
 * Copy
