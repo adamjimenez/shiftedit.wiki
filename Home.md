@@ -7,6 +7,8 @@ Preferences
 * View options
 * Master password  
 * Default file text
+
+
 * ~~Custom file associations~~  
 * ~~Skins~~
 * ~~Notes~~
