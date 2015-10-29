@@ -1,4 +1,4 @@
-# To implement (70/88)
+# To implement (71/88)
 
 * **Preview**  
 
@@ -20,8 +20,8 @@ Tree
 * Reveal in file tree
 * GDrive
 * Snippets
-* Edit in new tab
 
+* ~~Edit in new tab~~
 * ~~Chmod~~
 * ~~Upload by url~~
 * ~~size, date, perms columns~~
