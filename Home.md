@@ -3,12 +3,12 @@
 * Preview  
 
 Preferences  
-* **Edit preferences**
-* **Skins**  
+* **Apply editor preferences** 
 * **Custom file associations**  
 * View options
 * Master password  
 * Default file text
+* ~~Skins~~
 * ~~Notes~~
 * ~~Autosave~~  
 * ~~Exit warning~~
