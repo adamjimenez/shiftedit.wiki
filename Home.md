@@ -1,4 +1,4 @@
-# To implement (71/88)
+# To implement (72/88)
 
 * **Preview**  
 
@@ -14,13 +14,13 @@ Preferences
 * **Default file text**
 
 Tree
-* Move
 * Copy
 * Duplicate
 * Reveal in file tree
 * GDrive
 * Snippets
 
+* ~~Move~~
 * ~~Edit in new tab~~
 * ~~Chmod~~
 * ~~Upload by url~~
