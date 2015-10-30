@@ -1,15 +1,15 @@
-# To implement (80/89)
+# To implement (81/89)
 
 * Preview   
 * Master password  
 * Default file text
-* code theme
 * Tree Copy
 * Tree Duplicate
 * Reveal in file tree
 * GDrive
 * Snippets
 
+* ~~code theme~~
 * ~~View options~~
 * ~~Apply editor preferences~~ 
 * ~~Custom file associations~~  
