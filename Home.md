@@ -1,15 +1,17 @@
-# To implement (78/89)
+# To implement (80/89)
 
-* Preview  
-
-Preferences  
-* **Apply editor preferences** 
-* View options
+* Preview   
 * Master password  
 * Default file text
 * code theme
+* Tree Copy
+* Tree Duplicate
+* Reveal in file tree
+* GDrive
+* Snippets
 
-
+* ~~View options~~
+* ~~Apply editor preferences~~ 
 * ~~Custom file associations~~  
 * ~~Skins~~
 * ~~Notes~~
@@ -17,12 +19,6 @@ Preferences
 * ~~Exit warning~~
 
 Tree
-* Copy
-* Duplicate
-* Reveal in file tree
-* GDrive
-* Snippets
-
 * ~~Move~~
 * ~~Edit in new tab~~
 * ~~Chmod~~
