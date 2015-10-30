@@ -2,13 +2,13 @@
 
 * Preview   
 * Master password  
-* Default file text
 * Tree Copy
 * Tree Duplicate
 * Reveal in file tree
 * GDrive
 * Snippets
 
+* ~~Default file text~~
 * ~~code theme~~
 * ~~View options~~
 * ~~Apply editor preferences~~ 
