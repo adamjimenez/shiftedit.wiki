@@ -4,10 +4,10 @@ Preview
 Master password  
 Tree Copy  
 Tree Duplicate  
-Reveal in file tree  
 GDrive  
 Snippets  
 
+~~Reveal in file tree~~  
 * ~~Default file text~~
 * ~~code theme~~
 * ~~View options~~
