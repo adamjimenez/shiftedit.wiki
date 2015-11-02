@@ -1,12 +1,12 @@
-# To implement (83/89)
+# To implement (84/89)
 
-Preview   
-Master password  
+Preview    
 Tree Copy  
 Tree Duplicate  
 GDrive  
 Snippets  
 
+~~Master password~~ 
 ~~Reveal in file tree~~  
 * ~~Default file text~~
 * ~~code theme~~
