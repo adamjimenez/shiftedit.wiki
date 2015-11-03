@@ -1,11 +1,11 @@
-# To implement (84/89)
-
-Preview    
+# To implement (85/89)
+ 
 Tree Copy  
 Tree Duplicate  
 GDrive  
 Snippets  
 
+~~Preview~~   
 ~~Master password~~ 
 ~~Reveal in file tree~~  
 * ~~Default file text~~
