@@ -1,6 +1,6 @@
 # To implement (85/89)
  
-Tree Copy  
+Tree Copy/ Paste  
 Tree Duplicate  
 GDrive  
 Snippets  
